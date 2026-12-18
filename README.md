@@ -2,7 +2,7 @@
 
 Monitor de sistema, diagnóstico, segurança e limpeza inteligente para **Windows**, desenvolvido em Python com interface gráfica em Tkinter/ttk.
 
-![Tela inicial do Vigia](docs/screenshots/visao-geral.png)
+![Tela inicial do Vigia](visao-geral.png)
 
 ## Funcionalidades
 
