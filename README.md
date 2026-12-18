@@ -67,9 +67,7 @@ Monitor de sistema, diagnóstico, segurança e limpeza inteligente para **Window
 ├── Iniciar.cmd                  # Atalho para abrir Vigia-4.3.exe
 ├── requirements.txt             # Dependências Python
 ├── .gitignore                   # Ignora dados locais, logs e builds
-└── docs/
-    └── screenshots/
-        └── visao-geral.png      # Captura de tela da interface
+└── visao-geral.png      # Captura de tela da interface
 ```
 
 ## Requisitos
