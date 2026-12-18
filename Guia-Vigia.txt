@@ -1,0 +1,49 @@
+﻿VIGIA 4.3  |  Guia de uso
+
+Abra Vigia-4.3.exe para usar a versão portátil. Ela grava os dados na própria pasta. Para instalar na conta atual, use Instalar-Vigia.exe. O instalador pede confirmação e cria atalhos no menu Iniciar e na Área de Trabalho. A instalação tem seu próprio histórico. Use uma versão por vez.
+
+LIMPEZA INTELIGENTE • 4.3
+• A barra da análise automática acompanha as pastas de origem. Na pasta pessoal, a busca inicial mostra a contagem de arquivos e a comparação acompanha os candidatos a duplicata. Durante a exclusão, 100% indica que todos os itens foram processados. Confira os totais de excluídos e preservados. O Windows gerencia o progresso do esvaziamento da Lixeira.
+• Em Manutenção, abra Limpeza. Marque as categorias e escolha a idade mínima de 1, 7, 15 ou 30 dias. Analisar agora não remove nada.
+• O Vigia busca extensões temporárias conhecidas, caches gráficos, relatórios de falhas e caches de Chrome, Edge, Brave e Firefox. A análise dos navegadores não inclui senhas, cookies ou histórico. Os caches podem ser recriados pelos aplicativos.
+• Escolher pasta inicia uma análise separada de arquivos pessoais com 100 MiB ou mais, 180 dias ou mais ou conteúdo duplicado. Entre duplicatas, a cópia mais antiga fica fora da seleção. Tamanho e idade não tornam um arquivo dispensável.
+• Filtre por categoria ou pesquise pelo nome. Clique na caixa da linha para marcar um arquivo ou use Marcar todos para adicionar os resultados do filtro. A seleção persiste entre filtros. Desmarcar limpa toda a seleção.
+• Clique no tamanho de uma categoria para filtrar os resultados. Revisar e excluir mostra os caminhos e avisa sobre itens marcados fora do filtro. Excluir permanentemente apaga os arquivos selecionados sem passar pela Lixeira. Não é possível desfazer essa ação no Vigia.
+• Abrir Lixeira permite revisar e excluir itens individuais pelo Windows. Esvaziar Lixeira apaga todos os itens da Lixeira desta conta em todas as unidades após confirmação, independentemente da seleção da análise.
+
+RECURSOS DA VERSÃO 4.0
+• Na primeira abertura, escolha o nome e o modo. Para rever o assistente, abra Sobre e clique em Boas-vindas.
+• Essencial simplifica as listas. Profissional exibe identificadores, rede e demais colunas. Troque pelo botão Modo ou em Configurações. O botão ☰ recolhe ou expande a barra lateral.
+• Clique em Analisar computador para atualizar a estimativa de temporários e verificar desempenho, discos, inicialização, rede, segurança e aplicativos. A verificação opcional de integridade exige privilégios administrativos e usa sfc /verifyonly. O diagnóstico não aplica correções nem instala atualizações.
+• Índice de saúde: CPU, RAM e disco valem 15 pontos cada, segurança vale 35 e as leituras de rede local e aplicativos valem 10 cada. A nota é calculada sobre o peso observado e aparece a partir de 50% de cobertura. Uma nota alta com cobertura parcial não garante segurança. Em Segurança, a pontuação própria mostra apenas os pontos confirmados.
+• A tela inicial inclui médias de CPU e memória em blocos de 15 minutos nas últimas 24 horas. Role para ver o gráfico. Intervalos sem coleta ficam vazios.
+• Alertas de uso atípico comparam CPU e memória por aplicativo a médias locais, após 20 amostras e três desvios consecutivos. Também há avisos sobre desconexões, inicialização e alterações de segurança.
+• Em Histórico > Ações e restauração, consulte as ações, recupere preferências e acesse a restauração de entradas pausadas ou a Lixeira. A reversão de instalações e exclusões permanentes não está incluída.
+• Filtre com várias palavras ou com o nome da coluna, por exemplo pid:1234 ou organização:openai. Ctrl + K encontra telas e tarefas.
+• Em Sobre > Comparar instalador, escolha um executável local do Vigia com informações de versão. A comparação não executa nem autentica o arquivo. Não existe um canal oficial configurado para localizar novas versões online.
+
+NAVEGAÇÃO
+• Pressione Ctrl + K para buscar uma tarefa. Experimente bateria, computador lento ou Wi-Fi. Use as setas e Enter ou clique no resultado.
+• Alt + seta para a esquerda retorna à tela anterior. F5 atualiza os dados. Ctrl + F abre o filtro da tabela ou a busca geral.
+• Nas listas, selecione uma linha e use Ver detalhes para consultar e copiar os dados. Mostrar mais colunas revela os campos técnicos. Ajuda explica os termos de cada tela.
+
+PRIMEIROS PASSOS
+• Em Meu computador, consulte componentes, memória, armazenamento e sensores. Em Segurança, os cartões indicam o que foi verificado e o que requer atenção.
+• Em Configurações, escolha Geral, Aparência, Monitoramento ou Backup. Confirme em Salvar alterações.
+• Clique nas categorias do menu para abrir ou recolher as telas. Em Configurações, ajuste os limites, cartões e intervalo. Reabra o Vigia após mudar o tema.
+• O botão Bandeja mantém o monitor em execução. Clique no ícone para restaurar a janela. Quando a bandeja está bloqueada, o botão Minimizar usa a barra de tarefas. O X fecha o monitor.
+• O modo compacto mostra os indicadores em primeiro plano. Clique em Expandir para voltar.
+• Em Segurança, cada critério exibe o peso e a recomendação. Confira os pontos sem leitura antes de interpretar o total. Um aplicativo sem assinatura pode ser legítimo.
+• A tela Inicialização pausa e restaura entradas Run da conta atual. Para outras entradas, use o botão Windows. O backup de preferências não inclui o Registro, os históricos ou os arquivos do usuário.
+• Na tela Explorar, use Buscar para pesquisar no WinGet. O campo de filtro refina os resultados. A estrela marca o favorito. Para atualizações agendadas, escolha HH:MM em Configurações e salve. Mantenha o Vigia aberto naquele horário. Limpe o horário e salve para desativar.
+• Consulte Relatórios para exportar PDF e CSV. As comparações cobrem somente o tempo observado. A coleta de desempenho começa com o programa. O histórico local em SQLite é limitado a cerca de 90 dias e a lista de eventos aos últimos 500 registros.
+
+REDE E PRIVACIDADE
+O consumo por aplicativo depende das estatísticas do perfil de rede do Windows. Se a API não responder, use Dados do Windows. Dispositivos vêm do cache ARP e podem estar offline. A consulta externa de IP usa RDAP, o teste de velocidade usa a Cloudflare e a medição de estabilidade envia um ping a 1.1.1.1 a cada dez segundos após autorização. O WinGet consulta suas fontes. A verificação de assinaturas pode consultar serviços de certificados do Windows. Trate relatórios e históricos como dados pessoais.
+
+DESINSTALAÇÃO
+Desmarque a inicialização automática e restaure as entradas que desejar em Inicialização. Feche o Vigia. A versão instalada fica em %USERPROFILE%\AppData\Local\Programs\Vigia. Guarde seus históricos antes de remover a pasta e os atalhos criados no menu Iniciar e na Área de Trabalho.
+
+
+
+

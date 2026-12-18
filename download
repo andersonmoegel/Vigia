@@ -1,0 +1,26 @@
+# Dados locais, logs e estado em tempo de execução
+Eventos.jsonl
+Vigia.sqlite
+Vigia.sqlite-shm
+Vigia.sqlite-wal
+Preferencias.json
+Seguranca.json
+*.tmp
+
+# Executáveis e builds locais (publique na aba Releases do GitHub)
+*.exe
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
